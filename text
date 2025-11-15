@@ -1,0 +1,6 @@
+if (command === "bot") {
+  await sock.sendMessage(from, { text: "✅ *Bot aktif dan siap membantu!*" });
+  return;
+}
+
+

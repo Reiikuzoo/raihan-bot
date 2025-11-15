@@ -1,0 +1,106 @@
+[
+  {
+    "id": "1761828453880",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas anjay",
+    "datetime": "2025-10-30T12:48:00.000Z",
+    "createdAt": "2025-10-30T12:47:33.880Z",
+    "sent": true
+  },
+  {
+    "id": "1761828500654",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas anjay",
+    "datetime": "2025-10-30T12:49:00.000Z",
+    "createdAt": "2025-10-30T12:48:20.654Z",
+    "sent": true
+  },
+  {
+    "id": "1761828580333",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas anjay",
+    "datetime": "2025-10-30T12:50:00.000Z",
+    "createdAt": "2025-10-30T12:49:40.333Z",
+    "sent": true
+  },
+  {
+    "id": "1761829520118",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas mtk",
+    "datetime": "2025-10-30T13:06:00.000Z",
+    "createdAt": "2025-10-30T13:05:20.118Z",
+    "sent": true
+  },
+  {
+    "id": "1761829628208",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas mtk",
+    "datetime": "2025-10-30T13:08:00.000Z",
+    "createdAt": "2025-10-30T13:07:08.208Z",
+    "sent": true
+  },
+  {
+    "id": "1761832667737",
+    "groupId": "120363423221288738@g.us",
+    "text": "tugas anjay mabar",
+    "datetime": "2025-10-30T13:59:00.000Z",
+    "createdAt": "2025-10-30T13:57:47.737Z",
+    "sent": true
+  },
+  {
+    "id": "1761833252429",
+    "groupId": "120363423221288738@g.us",
+    "text": "mtk",
+    "datetime": "2025-10-30T14:09:00.000Z",
+    "createdAt": "2025-10-30T14:07:32.429Z",
+    "sent": true
+  },
+  {
+    "id": "1761903148963",
+    "groupId": "120363404162507775@g.us",
+    "text": "alpro w6",
+    "datetime": "2025-11-06T16:00:00.000Z",
+    "createdAt": "2025-10-31T09:32:28.963Z",
+    "sent": true
+  },
+  {
+    "id": "1761920369967",
+    "groupId": "120363404162507775@g.us",
+    "text": "RESPONSI TAMBAHAN *ALPRO SENIN JAM 13-16 RUANG 04111*, *MTK SELASA JAM 7-10 RUANG 04102*",
+    "datetime": "2025-11-02T12:00:00.000Z",
+    "createdAt": "2025-10-31T14:19:29.967Z",
+    "sent": true
+  },
+  {
+    "id": "1763083109819",
+    "groupId": "120363404162507775@g.us",
+    "text": "tugas alpro password",
+    "datetime": "2025-11-18T16:00:00.000Z",
+    "createdAt": "2025-11-14T01:18:29.819Z",
+    "sent": false
+  },
+  {
+    "id": "1763083284406",
+    "groupId": "120363404162507775@g.us",
+    "text": "uts logmat",
+    "datetime": "2025-11-14T06:30:00.000Z",
+    "createdAt": "2025-11-14T01:21:24.406Z",
+    "sent": true
+  },
+  {
+    "id": "1763168550100",
+    "groupId": "120363404162507775@g.us",
+    "text": "online agama jam 13.30",
+    "datetime": "2025-11-15T05:00:00.000Z",
+    "createdAt": "2025-11-15T01:02:30.100Z",
+    "sent": false
+  },
+  {
+    "id": "1763168639917",
+    "groupId": "120363404162507775@g.us",
+    "text": "Passcode: itenas",
+    "datetime": "2025-11-15T05:00:00.000Z",
+    "createdAt": "2025-11-15T01:03:59.917Z",
+    "sent": false
+  }
+]

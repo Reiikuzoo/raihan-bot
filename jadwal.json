@@ -1,0 +1,55 @@
+{
+  "senin": [
+    {
+      "mata_kuliah": "Pengetahuan Lingkungan",
+      "jam": "09.00 - 11.00",
+      "dosen": "Bu Mira",
+      "ruang": "04-102"
+    }
+  ],
+  "selasa": [
+    {
+      "mata_kuliah": "Matematika Responsi",
+      "jam": "13.00 - 15.00",
+      "dosen": "Bu Mira",
+      "ruang": "04-102"
+    }
+  ],
+  "rabu": [
+    {
+      "mata_kuliah": "Dasar dasar Sistem Informasi",
+      "jam": "13.00 - 15.00",
+      "dosen": "Bu Mira",
+      "ruang": "04-111"
+    }
+  ],
+  "kamis": [
+    {
+    "mata_kuliah": "Matematika",
+    "jam": "10.00 - 13.00",
+    "dosen": "Pa Jasman",
+    "ruang": "04-102"
+    }
+  ],
+  "jumat": [
+    {
+    "mata_kuliah": "Algoritma dan Pemrograman",
+    "jam": "14.00 - 17.00",
+    "dosen": "Pa Asep",
+    "ruang": "04-102"
+    }
+  ],
+  "sabtu": [
+    {
+      "mata_kuliah": "Logika Matematika",
+      "jam": "10.00 - 13.00",
+      "dosen": "Bu Sofia",
+      "ruang": "16-201"
+    }
+  ],
+  "minggu": [
+    {
+      "mata_kuliah":"Libur dong"
+    }
+  ]
+}
